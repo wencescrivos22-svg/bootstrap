@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SENNA · Las 24 horas del Rey</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" tabindex="0">
+
+  <nav id="menu" class="navbar navbar-expand-lg fixed-top barra">
+    <div class="container">
+      <a class="navbar-brand titulo-pixel" href="#inicio">SENNA</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#links" aria-controls="links" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="links">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#tematica">Temática</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#jugar">Jugar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="inicio" class="hero d-flex align-items-center text-center">
+    <div class="container">
+      <p class="etiqueta">Temporada 1991</p>
+      <h1 class="logo-senna">SENNA</h1>
+      <p class="subtitulo">Las 24 horas del Rey</p>
+      <p class="bajada mx-auto">
+        Una aventura gráfica interactiva sobre un día de Ayrton Senna en el Gran Premio de Brasil.
+        Cada decisión cuenta: podés ganar la carrera o terminar sentado en la banquina.
+      </p>
+      <a href="#jugar" class="btn btn-boton btn-lg me-2 mb-2">Jugar ahora</a>
+      <a href="#tematica" class="btn btn-outline-light btn-lg mb-2">Conocer el proyecto</a>
+    </div>
+  </header>
+
+  <section id="tematica" class="seccion">
+    <div class="container">
+      <h2 class="titulo-seccion">Temática</h2>
+
+      <div class="row g-5 align-items-center">
+
+        <div class="col-lg-6">
+          <p>
+            Nuestro trabajo se trata sobre un día de Ayrton Senna en un Gran Premio de Fórmula 1,
+            específicamente el Gran Premio de Brasil.
+          </p>
+          <p>
+            La historia arranca en la habitación del hotel, a las 6:30 de la mañana, y recorre el paddock,
+            el taller, la largada y la carrera. Durante el día tenés diferentes opciones y, dependiendo de lo
+            que elijas, puede pasar cualquier cosa: desde chocar el auto hasta ganar la carrera.
+          </p>
+
+          <div class="row g-3 mt-3 text-center">
+            <div class="col-4">
+              <div class="dato">
+                <span class="dato-numero">17</span>
+                <span class="dato-texto">pantallas</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="dato">
+                <span class="dato-numero">4</span>
+                <span class="dato-texto">finales</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="dato">
+                <span class="dato-numero">1</span>
+                <span class="dato-texto">día para decidir</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div id="carrusel" class="carousel slide marco" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Pantalla 1"></button>
+              <button type="button" data-bs-target="#carrusel" data-bs-slide-to="1" aria-label="Pantalla 2"></button>
+              <button type="button" data-bs-target="#carrusel" data-bs-slide-to="2" aria-label="Pantalla 3"></button>
+              <button type="button" data-bs-target="#carrusel" data-bs-slide-to="3" aria-label="Pantalla 4"></button>
+              <button type="button" data-bs-target="#carrusel" data-bs-slide-to="4" aria-label="Pantalla 5"></button>
+            </div>
+
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="img/pantalla-01.png" class="d-block w-100" alt="El buzo rojo de McLaren colgado en la habitación del hotel" loading="lazy">
+                <div class="carousel-caption d-none d-md-block"><p>6:30 AM: el día del Gran Premio</p></div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/pantalla-03.png" class="d-block w-100" alt="Senna rodeado de periodistas en el paddock" loading="lazy">
+                <div class="carousel-caption d-none d-md-block"><p>La prensa te espera en el paddock</p></div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/pantalla-04.png" class="d-block w-100" alt="Senna y los mecánicos revisando planos en el box" loading="lazy">
+                <div class="carousel-caption d-none d-md-block"><p>Obsesión por el detalle en el box</p></div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/pantalla-09.png" class="d-block w-100" alt="Senna con el casco puesto en la grilla de partida" loading="lazy">
+                <div class="carousel-caption d-none d-md-block"><p>Bandera verde: la largada</p></div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/pantalla-13.png" class="d-block w-100" alt="Senna festejando con la bandera de Brasil" loading="lazy">
+                <div class="carousel-caption d-none d-md-block"><p>Uno de los cuatro finales posibles</p></div>
+              </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="proceso" class="seccion seccion-alt">
+    <div class="container">
+      <h2 class="titulo-seccion">Proceso</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="linea-tiempo">
+
+            <div class="paso">
+              <h3 class="paso-titulo">1. La idea</h3>
+              <p>
+                Como a los dos nos gusta la Fórmula 1, nos pareció una buena idea hacer nuestro trabajo
+                sobre un día de Ayrton Senna.
+              </p>
+            </div>
+
+            <div class="paso">
+              <h3 class="paso-titulo">2. El guion</h3>
+              <p>
+                Armamos la historia pantalla por pantalla, con dos recorridos posibles desde el comienzo
+                y cuatro finales distintos.
+              </p>
+            </div>
+
+            <div class="paso">
+              <h3 class="paso-titulo">3. Las imágenes</h3>
+              <p>
+                Generamos con inteligencia artificial una ilustración para cada pantalla, en un mismo
+                estilo de historieta.
+              </p>
+            </div>
+
+            <div class="paso">
+              <h3 class="paso-titulo">4. El código</h3>
+              <p>
+                Programamos todo en p5.js: las pantallas, los botones que llevan de una a otra y los
+                finales. Al terminar cualquiera de ellos se puede volver a empezar.
+              </p>
+            </div>
+
+            <div class="paso">
+              <h3 class="paso-titulo">5. El sonido</h3>
+              <p>
+                Cada pantalla tiene su propio sonido, y los botones tienen su clic. La música de fondo
+                suena en los créditos.
+              </p>
+            </div>
+
+            <div class="paso">
+              <h3 class="paso-titulo">6. Los créditos</h3>
+              <p>
+                Un auto de Fórmula 1 baja por la pantalla y va dejando a su paso los nombres del equipo.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipo" class="seccion">
+    <div class="container">
+      <h2 class="titulo-seccion">Equipo</h2>
+
+      <div class="row justify-content-center g-4">
+
+        <div class="col-md-5 col-lg-4">
+          <div class="card tarjeta text-center h-100">
+            <div class="card-body">
+              <div class="avatar mx-auto">W</div>
+              <h3 class="card-title nombre">Wenceslao Crivos</h3>
+              <p class="card-text">20 años</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-5 col-lg-4">
+          <div class="card tarjeta text-center h-100">
+            <div class="card-body">
+              <div class="avatar mx-auto">M</div>
+              <h3 class="card-title nombre">Matías Legarreta</h3>
+              <p class="card-text">19 años</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="row justify-content-center mt-5">
+        <div class="col-lg-8 text-center">
+          <p>
+            Somos Wenceslao y Matías, ingresantes de la carrera. Nos hicimos amigos cursando Programación
+            juntos y haciendo los trabajos en grupo. Justo dio la casualidad de que a los dos nos gusta la
+            Fórmula 1, así que decidimos hacer nuestro trabajo final homenajeando al gran Ayrton Senna.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jugar" class="seccion seccion-alt">
+    <div class="container">
+      <h2 class="titulo-seccion">Jugar</h2>
+      <p class="text-center mb-4">
+        Elegí tu camino y llegá a uno de los cuatro finales. ¿Podés ganar el Gran Premio?
+      </p>
+
+      <div class="text-center">
+        <div class="marco juego d-inline-block mw-100">
+          <iframe src="juego/index.html" title="Senna - Las 24 horas del Rey" width="800" height="450" allow="autoplay"></iframe>
+        </div>
+
+        <p class="mt-4 mb-0">
+          <a href="juego/index.html" target="_blank" class="btn btn-boton">Abrir en otra pestaña</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="pie text-center">
+    <div class="container">
+      <p class="mb-0">Matías Legarreta y Wenceslao Crivos · Facultad de Artes · UNLP</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
